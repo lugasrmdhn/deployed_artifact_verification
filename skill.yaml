@@ -1,0 +1,25 @@
+name: deployed_artifact_verification
+title: Deployed Artifact Verification
+description: Verify a built app or page on its deployed public URL before calling it verified or sending the link to the user.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-855a1922-c43c-4d1a-8e00-2eef023cc979
+  - assistant-msg-0242ce62-b282-49eb-9c48-e5cede402bbb
+  - message:97bf4b46
+  - message:ff846aab
+  - message:a6958901
+  - message:98cc7e9c
+  - assistant-msg-1377ef6c-4eae-4e0f-8c76-86ad42482c1d
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 day window, artifacts sent as verified were checked on their deployed URL in a live browser first, no local pass was quoted as live proof, and no user correction showed the sent link serving a different version than claimed
+    window_days: 14
+  needs_review: false
+  rationale: Vice Run v4 through v11 repeatedly reported local passes of 60 of 60, 64 of 64, and 67 of 67 while the deployed link failed on the user phone, with the hero invisible, a palm in the lane, floating buildings, an empty deck, and cash as brown boxes. The agent admitted the local tests never checked the live link, the user asked why bad quality kept passing and told the agent to test the link before sending it, v10 was sent without a live test, and v11 was still serving v10 when the user tested it after a timed out share card. The system app_creation skill says to confirm the live deployment, but it does not forbid quoting a local pass as live proof, does not require a served version match, does not require saying plainly when the URL cannot be opened, and does not require a re-check after share or publish. Watcher liveness verification covers polling watches and availability announcements, not deployed builds. This narrow skill adds those four missing gates.
+  review_after: 2026-12-03T06:30:26.896550+00:00
+  reviewed_at: 2026-11-19T06:30:26.896550+00:00
+  run_id: sirun_bfb6325c7fcb4ab7bcc87ca108d1f1be
