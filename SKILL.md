@@ -36,6 +36,12 @@
 
 - When the user reports a defect on the live link, open the live URL first and reproduce it there before you rerun local tests.
 
+## House adaptation — how lugas works
+
+- This is lugas's anti-lalai rule applied to everything, not just web links: report done only after verifying the FINAL artifact or state itself — the published post read back on the platform, the on-chain receipt (status 0x1) plus the verified balance, the deployed page opened at its real URL. A builder log, a job's PASS claim, or a transaction hash alone is never evidence.
+- Report briefly in casual Indonesian, and keep the local-vs-live distinction explicit in one line (e.g. "lokal lolos, live belum dicek") instead of blending the two.
+- When lugas reports a defect, reproduce it on the live artifact first before changing anything.
+
 ## Available connectors
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
